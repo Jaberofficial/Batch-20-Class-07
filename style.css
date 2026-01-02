@@ -1,0 +1,14 @@
+.box {
+    background-color: aqua;
+    width: 200px;
+    height: 200px;
+
+    /* border have many type solid,dotted,dashed,ridge,inset,none */
+    border: 2px solid black;
+
+    /* border radius use for change border shape */
+    border-radius: 5px;
+
+    /* margin use for border margin create */
+    margin: 20px;
+}
